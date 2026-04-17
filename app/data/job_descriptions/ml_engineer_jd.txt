@@ -1,0 +1,22 @@
+Machine Learning Engineer
+
+We are looking for a Machine Learning Engineer with experience in Python, SQL, Machine Learning, Deep Learning, NLP, FastAPI, Streamlit, and data preprocessing.
+
+Responsibilities:
+- Build and deploy machine learning models
+- Work with NLP and text-based AI applications
+- Develop APIs using FastAPI
+- Build dashboards or interfaces using Streamlit
+- Perform feature engineering and model evaluation
+- Work with embeddings and semantic similarity systems
+
+Required Skills:
+Python
+SQL
+Machine Learning
+Deep Learning
+NLP
+FastAPI
+Streamlit
+Pandas
+Scikit-learn

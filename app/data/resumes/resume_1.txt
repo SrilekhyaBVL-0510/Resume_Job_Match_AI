@@ -1,0 +1,13 @@
+John Doe
+
+Skills:
+Python, SQL, Machine Learning, Deep Learning, NLP, FastAPI, Pandas, Scikit-learn
+
+Projects:
+- Built a document question-answering system using RAG and embeddings
+- Developed predictive machine learning models using logistic regression and random forest
+- Created REST APIs using FastAPI
+- Built dashboards using Streamlit
+
+Experience:
+Worked on NLP applications and semantic similarity systems for document retrieval.

@@ -1,0 +1,13 @@
+Alex Johnson
+
+Skills:
+Python, SQL, NLP, Transformers, FastAPI, Streamlit, LangChain, LLMs
+
+Projects:
+- Built chatbot systems using LLMs
+- Developed semantic search systems
+- Created APIs for AI-based applications
+- Worked on document summarization and embeddings
+
+Experience:
+Experience in AI engineering, NLP pipelines, and deployment of language model applications.

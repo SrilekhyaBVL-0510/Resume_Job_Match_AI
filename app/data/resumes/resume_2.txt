@@ -1,0 +1,13 @@
+Jane Smith
+
+Skills:
+Python, Excel, Power BI, Data Analysis, Statistics, Machine Learning
+
+Projects:
+- Built sales forecasting models
+- Performed customer segmentation analysis
+- Created dashboards using Power BI
+- Worked on data cleaning and preprocessing
+
+Experience:
+Strong experience in analytics and business intelligence with some machine learning exposure.
